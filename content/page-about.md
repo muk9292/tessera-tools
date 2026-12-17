@@ -16,9 +16,9 @@ Tessera Tools is a small design studio. We price our own work by the hour, quote
 
 Three calculators and five guides, all on one subject: the arithmetic of working for yourself.
 
-- <a href="{{BASE}}/tools/freelance-hourly-rate-calculator/">Hourly rate calculator</a> — from the income you want to keep, your costs, your tax and the hours you can bill.
-- <a href="{{BASE}}/tools/quarterly-tax-estimator/">Quarterly tax estimator</a> — 2026 federal figures for US sole proprietors, with the safe-harbour test.
-- <a href="{{BASE}}/tools/project-quote-calculator/">Quote calculator</a> — hours, contingency, materials, deposit, and the effective hourly rate.
+- [Hourly rate calculator]({{BASE}}/tools/freelance-hourly-rate-calculator/) — from the income you want to keep, your costs, your tax and the hours you can bill.
+- [Quarterly tax estimator]({{BASE}}/tools/quarterly-tax-estimator/) — 2026 federal figures for US sole proprietors, with the safe-harbour test.
+- [Quote calculator]({{BASE}}/tools/project-quote-calculator/) — hours, contingency, materials, deposit, and the effective hourly rate.
 
 ## Which figures the calculators use
 
@@ -39,11 +39,11 @@ They are educational estimates, not tax, legal or financial advice, and they are
 
 ## Privacy, briefly
 
-No accounts. No analytics script. No advertising. No cookie set by this site. Everything you type is calculated in your browser and never sent anywhere; nothing is stored between visits. The full detail is in the <a href="{{BASE}}/privacy/">privacy page</a>.
+No accounts. No analytics script. No advertising. No cookie set by this site. Everything you type is calculated in your browser and never sent anywhere; nothing is stored between visits. The full detail is in the [privacy page]({{BASE}}/privacy/).
 
 ## Corrections
 
-If a figure is wrong, it should be corrected in public rather than quietly. Write to us through the studio's <a href="https://www.etsy.com/shop/TesseraPaper" rel="nofollow noopener" target="_blank">Etsy shop message</a> with the page and the number, and the page will be updated with the date of the change.
+If a figure is wrong, it should be corrected in public rather than quietly. Write to us through the studio's [Etsy shop message](https://www.etsy.com/shop/TesseraPaper) with the page and the number, and the page will be updated with the date of the change.
 
 ## The paid tools
 

@@ -27,7 +27,7 @@ faq:
     a: A way of sizing each installment by the income earned in that period rather than as a quarter of the year. If your income is seasonal or arrived late, it can lower earlier payments legitimately. It uses Schedule AI of Form 2210 and is more paperwork than the even split.
 ---
 
-> Answer: pay 90% of this year's tax or 100% of last year's — whichever is smaller — in four installments on 15 April, 15 June, 15 September and 15 January. Take 25–30% out of every payment into a separate account and the schedule stops being a problem.
+> Answer: Pay 90% of this year's tax or 100% of last year's — whichever is smaller — in four installments on 15 April, 15 June, 15 September and 15 January. Take 25–30% out of every payment into a separate account and the schedule stops being a problem.
 
 ## The rule, in one paragraph
 
@@ -46,7 +46,7 @@ Two quirks worth remembering. The second period is two months long and the third
 
 ## How much to save from each payment
 
-The honest method is to take last year's total tax, divide it by last year's revenue, and apply that percentage to every invoice. If last year is not representative, use the estimate from the <a href="{{BASE}}/tools/quarterly-tax-estimator/">quarterly tax estimator</a>: annual tax divided by expected revenue.
+The honest method is to take last year's total tax, divide it by last year's revenue, and apply that percentage to every invoice. If last year is not representative, use the estimate from the [quarterly tax estimator]({{BASE}}/tools/quarterly-tax-estimator/): annual tax divided by expected revenue.
 
 For a US sole proprietor, the working range is:
 
@@ -112,7 +112,7 @@ That is the whole system. It takes about twenty minutes a month and removes the 
 
 ## Sources
 
-- <a href="https://www.irs.gov/forms-pubs/about-form-1040-es" rel="nofollow noopener" target="_blank">IRS — Form 1040-ES, estimated tax for individuals</a>
-- <a href="https://www.irs.gov/payments" rel="nofollow noopener" target="_blank">IRS — payment options</a>
-- <a href="https://www.irs.gov/pub/irs-drop/rp-25-32.pdf" rel="nofollow noopener" target="_blank">IRS Rev. Proc. 2025-32</a> — 2026 figures
-- <a href="https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes" rel="nofollow noopener" target="_blank">IRS — self-employment tax</a>
+- [IRS — Form 1040-ES, estimated tax for individuals](https://www.irs.gov/forms-pubs/about-form-1040-es)
+- [IRS — payment options](https://www.irs.gov/payments)
+- [IRS Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf) — 2026 figures
+- [IRS — self-employment tax](https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes)

@@ -27,6 +27,9 @@ SITE_NAME = "Tessera Tools"
 ORIGIN = "https://muk9292.github.io"
 BASE = "/tessera-tools"            # set to "" when the site moves to its own domain
 URL = ORIGIN + BASE
+
+# --base "" --out preview   → a local copy with root-relative links, served from
+# the output folder (`python3 -m http.server` inside it).
 TODAY = datetime.date.today()
 
 PRODUCTS = {
@@ -834,6 +837,13 @@ def build_og(items):
 
 
 def main():
+    global BASE, URL, OUT
+    args = sys.argv[1:]
+    if "--base" in args:
+        BASE = args[args.index("--base") + 1]
+        URL = ORIGIN + BASE
+    if "--out" in args:
+        OUT = os.path.join(HERE, args[args.index("--out") + 1])
     if os.path.isdir(OUT):
         shutil.rmtree(OUT)
     os.makedirs(OUT, exist_ok=True)

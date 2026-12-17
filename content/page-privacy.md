@@ -28,7 +28,7 @@ If advertising is added later — for example through Google AdSense — this pa
 
 ## Hosting
 
-The site is served by GitHub Pages. Like any web server, GitHub records technical information about requests — IP address, browser type, the page requested, the time — in its own logs, under <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="nofollow noopener" target="_blank">GitHub's privacy statement</a>. We do not have access to those logs.
+The site is served by GitHub Pages. Like any web server, GitHub records technical information about requests — IP address, browser type, the page requested, the time — in its own logs, under [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). We do not have access to those logs.
 
 ## Fonts and assets
 
@@ -48,4 +48,4 @@ If this policy changes, the date at the top of the page changes with it. Materia
 
 ## Contact
 
-Questions about this page can go through the studio's <a href="https://www.etsy.com/shop/TesseraPaper" rel="nofollow noopener" target="_blank">Etsy shop message</a>.
+Questions about this page can go through the studio's [Etsy shop message](https://www.etsy.com/shop/TesseraPaper).

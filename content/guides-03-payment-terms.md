@@ -111,5 +111,5 @@ Most of these situations were visible in the first email. The point of terms is 
 
 ## Sources
 
-- <a href="https://www.irs.gov/publications/p535" rel="nofollow noopener" target="_blank">IRS Publication 535 — business expenses, bad debts</a>
-- <a href="https://www.irs.gov/publications/p334" rel="nofollow noopener" target="_blank">IRS Publication 334 — tax guide for small business</a>
+- [IRS Publication 535 — business expenses, bad debts](https://www.irs.gov/publications/p535)
+- [IRS Publication 334 — tax guide for small business](https://www.irs.gov/publications/p334)

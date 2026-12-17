@@ -29,7 +29,7 @@ faq:
     a: It is 15.3% of 92.35% of net profit, which is about 14.1% of profit, and above $200,000 of net earnings a further 0.9% Additional Medicare Tax applies. The figure shown here follows that order.
 ---
 
-> Answer: estimate the federal tax on the whole year's profit, subtract what you have already paid, and divide by four. For a single filer with $60,000 of 2026 net profit that is about $12,037 for the year, or $3,009 per Form 1040-ES installment.
+> Answer: Estimate the federal tax on the whole year's profit, subtract what you have already paid, and divide by four. For a single filer with $60,000 of 2026 net profit that is about $12,037 for the year, or $3,009 per Form 1040-ES installment.
 
 {{calc:tax}}
 
@@ -51,7 +51,7 @@ In practice that means almost every profitable sole proprietor without a paychec
 | 3rd | 1 June – 31 August 2026 | 15 September 2026 |
 | 4th | 1 September – 31 December 2026 | 15 January 2027 |
 
-The periods are deliberately uneven, which is why "quarterly" is misleading. A weekend or holiday moves the date to the next business day; the IRS publishes the current schedule with <a href="https://www.irs.gov/forms-pubs/about-form-1040-es" rel="nofollow noopener" target="_blank">Form 1040-ES</a>.
+The periods are deliberately uneven, which is why "quarterly" is misleading. A weekend or holiday moves the date to the next business day; the IRS publishes the current schedule with [Form 1040-ES](https://www.irs.gov/forms-pubs/about-form-1040-es).
 
 ## How the estimate is built
 
@@ -95,7 +95,7 @@ Paying the smaller of the two is enough to avoid the underpayment penalty, even 
 
 **Set aside as you get paid.** Divide the annual estimate by your expected revenue and take that percentage out of every invoice into a separate account. At $60,000 of profit and, say, $80,000 of revenue, $12,037 is about 15% of each payment — plus state tax. Most freelancers use 25–30% to leave room for a good year.
 
-**Pay from the account, not from your current account.** The IRS accepts <a href="https://www.irs.gov/payments" rel="nofollow noopener" target="_blank">Direct Pay, EFTPS and card payments</a>. Direct Pay from a bank account is free; cards carry a fee.
+**Pay from the account, not from your current account.** The IRS accepts [Direct Pay, EFTPS and card payments](https://www.irs.gov/payments). Direct Pay from a bank account is free; cards carry a fee.
 
 **Pay even if you are late.** The penalty keeps accruing until the payment lands; sending something now stops the clock on that portion.
 
@@ -109,7 +109,7 @@ Credits (child tax credit, education, energy), itemised deductions, retirement c
 
 ## Sources
 
-- <a href="https://www.irs.gov/pub/irs-drop/rp-25-32.pdf" rel="nofollow noopener" target="_blank">IRS Rev. Proc. 2025-32</a> — 2026 rate tables and standard deduction
-- <a href="https://www.ssa.gov/news/en/cola/factsheets/2026.html" rel="nofollow noopener" target="_blank">SSA — 2026 COLA fact sheet</a> — wage base $184,500
-- <a href="https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes" rel="nofollow noopener" target="_blank">IRS — self-employment tax</a>
-- <a href="https://www.irs.gov/forms-pubs/about-form-1040-es" rel="nofollow noopener" target="_blank">IRS — Form 1040-ES</a>
+- [IRS Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf) — 2026 rate tables and standard deduction
+- [SSA — 2026 COLA fact sheet](https://www.ssa.gov/news/en/cola/factsheets/2026.html) — wage base $184,500
+- [IRS — self-employment tax](https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes)
+- [IRS — Form 1040-ES](https://www.irs.gov/forms-pubs/about-form-1040-es)

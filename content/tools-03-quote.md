@@ -27,7 +27,7 @@ faq:
     a: 10% on a well-defined brief, 20% where the scope depends on feedback or third parties, more if you have never done this kind of project. Contingency is not padding — it is the price of the revisions you know will come.
 ---
 
-> Answer: quote the project, not the hours. Take an honest hour estimate, add 10–20% contingency, multiply by your rate, add materials, then show a deposit of 30–50% of the total. The effective rate underneath tells you whether the price still works.
+> Answer: Quote the project, not the hours. Take an honest hour estimate, add 10–20% contingency, multiply by your rate, add materials, then show a deposit of 30–50% of the total. The effective rate underneath tells you whether the price still works.
 
 {{calc:quote}}
 
@@ -66,7 +66,7 @@ The deposit is not a discount and it is not a courtesy. It is the price of reser
 
 ## The effective rate is the number to check
 
-The quote total is what the client sees; the effective rate is what you earn. Materials pass through, discounts reduce labour, and contingency inflates the hours. If the effective rate falls below your <a href="{{BASE}}/tools/freelance-hourly-rate-calculator/">break-even floor</a>, the project loses money even though it looks profitable at the top line.
+The quote total is what the client sees; the effective rate is what you earn. Materials pass through, discounts reduce labour, and contingency inflates the hours. If the effective rate falls below your [break-even floor]({{BASE}}/tools/freelance-hourly-rate-calculator/), the project loses money even though it looks profitable at the top line.
 
 Watch for three patterns:
 
@@ -94,5 +94,5 @@ The calculator does not know your market, your client's budget or your appetite 
 
 ## Sources
 
-- <a href="https://www.irs.gov/publications/p334" rel="nofollow noopener" target="_blank">IRS Publication 334 — small business expenses</a>
-- <a href="https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes" rel="nofollow noopener" target="_blank">IRS — self-employment tax</a>
+- [IRS Publication 334 — small business expenses](https://www.irs.gov/publications/p334)
+- [IRS — self-employment tax](https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes)

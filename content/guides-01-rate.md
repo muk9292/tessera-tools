@@ -27,7 +27,7 @@ faq:
     a: Do not lower the rate — lower the scope. A cheaper price for the same work tells the client your first number was not real. A smaller deliverable for a smaller price keeps the rate intact.
 ---
 
-> Answer: work out your floor from the income you need, check it against two or three live briefs in your specialism, then price the outcome when you can. Write the number down before the call, and never invent it under pressure.
+> Answer: Work out your floor from the income you need, check it against two or three live briefs in your specialism, then price the outcome when you can. Write the number down before the call, and never invent it under pressure.
 
 ## Why salary ÷ 2,080 produces a number that fails
 
@@ -49,7 +49,7 @@ Put the three back and the same lifestyle needs a rate roughly 1.7 to 2.2 times 
 | Market | What do comparable people charge for this? | The range your client already expects |
 | Value | What is this outcome worth to the client? | The ceiling, and the price on the good days |
 
-**Cost** is arithmetic, and the <a href="{{BASE}}/tools/freelance-hourly-rate-calculator/">hourly rate calculator</a> does it in a minute. Take the income you want to keep, add business costs, divide by one minus your tax rate, add a buffer for slow months, divide by billable hours. This number is not negotiable with yourself: below it, the year does not add up.
+**Cost** is arithmetic, and the [hourly rate calculator]({{BASE}}/tools/freelance-hourly-rate-calculator/) does it in a minute. Take the income you want to keep, add business costs, divide by one minus your tax rate, add a buffer for slow months, divide by billable hours. This number is not negotiable with yourself: below it, the year does not add up.
 
 **Market** is evidence, not vibes. Three sources are enough: live job posts with stated budgets, two or three freelancers in your specialism who publish rates, and your own last five invoices. If your cost-based number sits 40% above every comparison, you are either selling to the wrong segment or your costs are too high for the work — both are fixable, but only if you look.
 
@@ -117,5 +117,5 @@ Any two of those together are reason enough to re-run the numbers this week.
 
 ## Sources
 
-- <a href="https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes" rel="nofollow noopener" target="_blank">IRS — self-employment tax</a>
-- <a href="https://www.irs.gov/pub/irs-drop/rp-25-32.pdf" rel="nofollow noopener" target="_blank">IRS Rev. Proc. 2025-32</a> — 2026 brackets
+- [IRS — self-employment tax](https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes)
+- [IRS Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf) — 2026 brackets

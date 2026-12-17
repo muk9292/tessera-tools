@@ -29,7 +29,7 @@ faq:
     a: Usually yes, under Section 179 or bonus depreciation, if it is used more than 50% for business. The alternative is to depreciate it over several years. Either way, keep the receipt and the business-use percentage.
 ---
 
-> Answer: deduct what is ordinary and necessary for your work, keep the receipt and the business reason, and ignore anything that is really personal. Meals are 50%, the simplified home office is capped at $1,500, and mileage in 2026 is 72.5 cents a mile to June and 76 cents after.
+> Answer: Deduct what is ordinary and necessary for your work, keep the receipt and the business reason, and ignore anything that is really personal. Meals are 50%, the simplified home office is capped at $1,500, and mileage in 2026 is 72.5 cents a mile to June and 76 cents after.
 
 ## Why deductions matter more than they look
 
@@ -105,7 +105,7 @@ Keep records for at least three years after you file, six if you underreport inc
 
 ## How this connects to the rest of the year
 
-Deductions lower net profit, which lowers the quarterly estimate as well as the April bill. That is why the <a href="{{BASE}}/tools/quarterly-tax-estimator/">quarterly tax estimator</a> asks for profit rather than revenue: a $6,000 software and insurance bill changes both numbers.
+Deductions lower net profit, which lowers the quarterly estimate as well as the April bill. That is why the [quarterly tax estimator]({{BASE}}/tools/quarterly-tax-estimator/) asks for profit rather than revenue: a $6,000 software and insurance bill changes both numbers.
 
 The practical routine: book expenses monthly, review the categories once a quarter against the list above, and re-run the estimate whenever a big cost or a big payment lands. Twelve small reviews beat one April panic.
 
@@ -113,8 +113,8 @@ The practical routine: book expenses monthly, review the categories once a quart
 
 ## Sources
 
-- <a href="https://www.irs.gov/forms-pubs/about-schedule-c-form-1040" rel="nofollow noopener" target="_blank">IRS — About Schedule C (Form 1040)</a>
-- <a href="https://www.irs.gov/publications/p535" rel="nofollow noopener" target="_blank">IRS Publication 535 — Business expenses</a>
-- <a href="https://www.irs.gov/taxtopics/tc510" rel="nofollow noopener" target="_blank">IRS Topic 510 — Business use of home</a>
-- <a href="https://www.irs.gov/tax-professionals/standard-mileage-rates" rel="nofollow noopener" target="_blank">IRS — standard mileage rates</a>
-- <a href="https://www.irs.gov/newsroom/irs-sets-2026-business-standard-mileage-rate-at-725-cents-per-mile-up-25-cents" rel="nofollow noopener" target="_blank">IRS IR-2025-128 — 2026 mileage rate</a>
+- [IRS — About Schedule C (Form 1040)](https://www.irs.gov/forms-pubs/about-schedule-c-form-1040)
+- [IRS Publication 535 — Business expenses](https://www.irs.gov/publications/p535)
+- [IRS Topic 510 — Business use of home](https://www.irs.gov/taxtopics/tc510)
+- [IRS — standard mileage rates](https://www.irs.gov/tax-professionals/standard-mileage-rates)
+- [IRS IR-2025-128 — 2026 mileage rate](https://www.irs.gov/newsroom/irs-sets-2026-business-standard-mileage-rate-at-725-cents-per-mile-up-25-cents)

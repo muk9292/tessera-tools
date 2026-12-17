@@ -27,7 +27,7 @@ faq:
     a: Estimate the hours, add the top of your contingency range, and cap the risk in the contract with a revision limit and a described scope. If the estimate is still uncertain, quote the first phase only.
 ---
 
-> Answer: price by the hour when the scope is unclear, by the project when it is clear, and convert between them with an honest hour estimate plus 20–50% for revisions and risk. Never show the client the hours behind a fixed fee.
+> Answer: Price by the hour when the scope is unclear, by the project when it is clear, and convert between them with an honest hour estimate plus 20–50% for revisions and risk. Never show the client the hours behind a fixed fee.
 
 ## The real difference is who carries the overrun
 
@@ -103,11 +103,11 @@ The options must differ in **scope**, not in rate. Three prices for identical wo
 
 Accept, with three conditions: a written estimate of hours with a range, a weekly timesheet the client can see, and a clause that work pauses if the estimate is exceeded until the client approves more. The last one converts the hourly arrangement into something that cannot run away.
 
-The <a href="{{BASE}}/tools/project-quote-calculator/">quote calculator</a> does the arithmetic — hours, contingency, materials, discount, deposit, effective rate — so that the number you say on the call is one you worked out beforehand.
+The [quote calculator]({{BASE}}/tools/project-quote-calculator/) does the arithmetic — hours, contingency, materials, discount, deposit, effective rate — so that the number you say on the call is one you worked out beforehand.
 
 [[cta:rate-card]]
 
 ## Sources
 
-- <a href="https://www.irs.gov/publications/p334" rel="nofollow noopener" target="_blank">IRS Publication 334 — small business tax guide</a>
-- <a href="https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes" rel="nofollow noopener" target="_blank">IRS — self-employment tax</a>
+- [IRS Publication 334 — small business tax guide](https://www.irs.gov/publications/p334)
+- [IRS — self-employment tax](https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes)

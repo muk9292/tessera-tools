@@ -36,4 +36,4 @@ The tools and these terms may change. The date at the top of each page records t
 
 ## Contact
 
-Through the studio's <a href="https://www.etsy.com/shop/TesseraPaper" rel="nofollow noopener" target="_blank">Etsy shop message</a>.
+Through the studio's [Etsy shop message](https://www.etsy.com/shop/TesseraPaper).

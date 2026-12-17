@@ -14,7 +14,7 @@ card_title: Hourly rate calculator
 card_desc: Turn a take-home target, business costs and real billable hours into an hourly, day and week rate.
 card_more: Calculate
 og_sub: From the income you want to keep — not from 2,080 hours
-side: <a href="#how">How the maths works</a>
+side: [How the maths works](#how)
 faq:
   - q: How do I calculate my freelance hourly rate?
     a: Divide the income you want to take home plus your annual business expenses by one minus your tax rate, add a profit buffer, then divide by the hours you can bill in a year. At $60,000 take-home, $6,000 of expenses, 30% tax and 1,150 billable hours, that is about $82 an hour before the buffer and $90 with a 10% buffer.
@@ -30,7 +30,7 @@ faq:
     a: Yes. The tax field is a percentage you choose, so a UK sole trader can enter income tax plus Class 2 and 4 National Insurance as one figure, and the currency selector covers the display. Only the quarterly tax estimator is US-specific.
 ---
 
-> Answer: divide the money you want to keep, plus your business costs, by one minus your tax rate, add a buffer, and divide by the hours you can actually bill. Everything else is detail.
+> Answer: Divide the money you want to keep, plus your business costs, by one minus your tax rate, add a buffer, and divide by the hours you can actually bill. Everything else is detail.
 
 {{calc:hourly}}
 
@@ -79,7 +79,7 @@ If you do not know your real figure, guess low, then track your time for a month
 
 For a US sole proprietor, the tax field should cover income tax plus self-employment tax — usually 25% to 35% of profit, more in high-tax states. For a UK sole trader, combine income tax with Class 2 and Class 4 National Insurance. In the EU, add social contributions. If you already know your effective rate from last year's return, use that number rather than a guess: it is the single input that most people underestimate.
 
-The <a href="/tessera-tools/tools/quarterly-tax-estimator/">quarterly tax estimator</a> works out the US figure properly, including the deduction for half of self-employment tax and the 20% business income deduction.
+The [quarterly tax estimator](/tessera-tools/tools/quarterly-tax-estimator/) works out the US figure properly, including the deduction for half of self-employment tax and the 20% business income deduction.
 
 ## What this calculator leaves out
 
@@ -100,6 +100,6 @@ The <a href="/tessera-tools/tools/quarterly-tax-estimator/">quarterly tax estima
 
 ## Sources
 
-- <a href="https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes" rel="nofollow noopener" target="_blank">IRS — self-employment tax</a>
-- <a href="https://www.irs.gov/pub/irs-drop/rp-25-32.pdf" rel="nofollow noopener" target="_blank">IRS Rev. Proc. 2025-32 — 2026 brackets and standard deduction</a>
-- <a href="https://www.ssa.gov/news/en/cola/factsheets/2026.html" rel="nofollow noopener" target="_blank">SSA — 2026 cost-of-living fact sheet</a>
+- [IRS — self-employment tax](https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes)
+- [IRS Rev. Proc. 2025-32 — 2026 brackets and standard deduction](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf)
+- [SSA — 2026 cost-of-living fact sheet](https://www.ssa.gov/news/en/cola/factsheets/2026.html)

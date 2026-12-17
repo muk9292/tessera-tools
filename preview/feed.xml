@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Tessera Tools — guides</title>
+  <link>https://muk9292.github.io/guides/</link>
+  <description>Free calculators and plain-English guides for freelancers.</description>
+  <language>en-us</language>
+  <atom:link href="https://muk9292.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>How to set your freelance hourly rate in 2026</title>
+    <link>https://muk9292.github.io/guides/how-to-set-freelance-hourly-rate/</link>
+    <guid isPermaLink="true">https://muk9292.github.io/guides/how-to-set-freelance-hourly-rate/</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
+    <description>The three pricing bases that matter, how to check the market without guessing, how to present a rate as a day rate or quote, and how to raise it without losing the client.</description>
+  </item>
+  <item>
+    <title>Quarterly estimated taxes: the schedule, the safe harbour, and how much to save</title>
+    <link>https://muk9292.github.io/guides/quarterly-estimated-taxes/</link>
+    <guid isPermaLink="true">https://muk9292.github.io/guides/quarterly-estimated-taxes/</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
+    <description>When the four Form 1040-ES payments fall due for 2026, how the safe harbour protects you from penalties, how much to take out of every invoice, and what to do when income is uneven.</description>
+  </item>
+  <item>
+    <title>Deposits and payment terms that get invoices paid</title>
+    <link>https://muk9292.github.io/guides/freelance-deposits-payment-terms/</link>
+    <guid isPermaLink="true">https://muk9292.github.io/guides/freelance-deposits-payment-terms/</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
+    <description>How much deposit to ask for, what the contract has to say about cancellation and late payment, and the reminder schedule that collects most overdue invoices without a fight.</description>
+  </item>
+  <item>
+    <title>Schedule C deductions freelancers actually use (and the ones that get disallowed)</title>
+    <link>https://muk9292.github.io/guides/schedule-c-deductions/</link>
+    <guid isPermaLink="true">https://muk9292.github.io/guides/schedule-c-deductions/</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
+    <description>The deduction categories freelancers really claim, the limits that apply in 2026 — meals at 50%, the simplified home office, the two mileage rates — and the record that makes each one survive a review.</description>
+  </item>
+  <item>
+    <title>Hourly rate or fixed price? How to quote a project without losing money</title>
+    <link>https://muk9292.github.io/guides/hourly-rate-vs-fixed-price-quote/</link>
+    <guid isPermaLink="true">https://muk9292.github.io/guides/hourly-rate-vs-fixed-price-quote/</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
+    <description>When the clock is the fair measure, when a fixed fee pays better, how to convert an hourly rate into a project price with contingency, and the four clauses that stop scope creep.</description>
+  </item>
+</channel>
+</rss>
