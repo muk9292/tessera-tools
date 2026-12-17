@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quarterly Tax Calculator for Self-Employed (2026 IRS figures) — Tessera Tools</title>
+<meta name="description" content="Estimate your 2026 federal tax as a sole proprietor, 1099 contractor or single-member LLC, split across the four Form 1040-ES dates, with the safe-harbour test. Free, no signup.">
+<link rel="canonical" href="https://muk9292.github.io/tessera-tools/tools/quarterly-tax-estimator/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="theme-color" content="#FBFAF7">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tessera Tools">
+<meta property="og:title" content="Quarterly Tax Calculator for Self-Employed (2026 IRS figures) — Tessera Tools">
+<meta property="og:description" content="Estimate your 2026 federal tax as a sole proprietor, 1099 contractor or single-member LLC, split across the four Form 1040-ES dates, with the safe-harbour test. Free, no signup.">
+<meta property="og:url" content="https://muk9292.github.io/tessera-tools/tools/quarterly-tax-estimator/">
+<meta property="og:image" content="https://muk9292.github.io/tessera-tools/assets/og/quarterly-tax-estimator-for-self-employed-2026.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Quarterly Tax Calculator for Self-Employed (2026 IRS figures) — Tessera Tools">
+<meta name="twitter:description" content="Estimate your 2026 federal tax as a sole proprietor, 1099 contractor or single-member LLC, split across the four Form 1040-ES dates, with the safe-harbour test. Free, no signup.">
+<meta name="twitter:image" content="https://muk9292.github.io/tessera-tools/assets/og/quarterly-tax-estimator-for-self-employed-2026.png">
+<link rel="icon" href="/tessera-tools/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/tessera-tools/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Tessera Tools — guides" href="/tessera-tools/feed.xml">
+<link rel="preload" href="/tessera-tools/assets/fonts/InstrumentSerif-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/tessera-tools/assets/fonts/InterTight-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/tessera-tools/assets/style.css">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebApplication",
+   "name": "Quarterly tax estimator for self-employed (2026)",
+   "url": "https://muk9292.github.io/tessera-tools/tools/quarterly-tax-estimator/",
+   "applicationCategory": "FinanceApplication",
+   "operatingSystem": "Any browser",
+   "browserRequirements": "JavaScript",
+   "description": "Estimate your 2026 federal tax as a sole proprietor, 1099 contractor or single-member LLC, split across the four Form 1040-ES dates, with the safe-harbour test. Free, no signup.",
+   "dateModified": "2026-12-18",
+   "inLanguage": "en-US",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Tessera Tools",
+    "url": "https://muk9292.github.io/tessera-tools/"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://muk9292.github.io/tessera-tools/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Calculators",
+     "item": "https://muk9292.github.io/tessera-tools/tools/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Quarterly tax",
+     "item": "https://muk9292.github.io/tessera-tools/tools/quarterly-tax-estimator/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How much should a self-employed person pay in quarterly taxes?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Estimate the tax on your whole year's profit, subtract what has already been withheld or paid, and divide the rest into four installments. A single filer with $60,000 of 2026 profit owes roughly $12,000 in federal tax, about $3,000 a quarter."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "When are quarterly taxes due in 2026?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "15 April 2026, 15 June 2026, 15 September 2026 and 15 January 2027. The periods are not equal quarters — the second covers only April and May, and the fourth covers September to December."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I have to pay quarterly if I am a new freelancer?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You generally must once you expect to owe $1,000 or more for the year after withholding and credits. In your first year the 100% prior-year safe harbour is often not available, so the 90% of current-year tax test applies."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the safe harbour rule?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You avoid the underpayment penalty if your payments plus withholding reach 90% of this year's tax, or 100% of last year's tax (110% if last year's adjusted gross income was over $150,000). Pay against the smaller of those two."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does the estimator include state tax?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Only as a flat percentage you enter. Real state rules have brackets, credits and local taxes, so treat that field as a rough set-aside rather than a filing figure."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why is my self-employment tax more than 15.3% of my profit?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It is 15.3% of 92.35% of net profit, which is about 14.1% of profit, and above $200,000 of net earnings a further 0.9% Additional Medicare Tax applies. The figure shown here follows that order."
+     }
+    }
+   ]
+  }
+ ]
+}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="/tessera-tools/">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="11" stroke="currentColor" stroke-width="1.35"/><path d="M1 12h22" stroke="currentColor" stroke-width="1.35"/><path d="M3.4 12a8.6 8.6 0 0 0 17.2 0z" fill="#B3381D"/></svg>
+      <b>Tessera Tools</b><span>free calculators</span>
+    </a>
+    <nav class="nav" aria-label="Primary"><a href="/tessera-tools/tools/" aria-current="page">Calculators</a><a href="/tessera-tools/guides/">Guides</a><a href="/tessera-tools/about/">About</a></nav>
+  </div>
+</header>
+<main id="main">
+<article>
+<header class="article-head"><div class="narrow">
+<p class="eyebrow">Free calculator · 2026 federal figures</p>
+<h1>Quarterly tax estimator for self-employed (2026)</h1>
+<div class="article-meta"><span>Checked 18 December 2026</span><span class="dot">·</span><span>8 min read</span><span class="dot">·</span><span>No signup · nothing stored</span></div>
+</div></header>
+<div class="wrap"><div class="layout"><div class="prose">
+<div class="answer"><span class="lab">Short answer</span><p>estimate the federal tax on the whole year's profit, subtract what you have already paid, and divide by four. For a single filer with $60,000 of 2026 net profit that is about $12,037 for the year, or $3,009 per Form 1040-ES installment.</p></div>
+<div class="calc" data-calc="tax">
+  <div class="calc-head"><span class="t">2026 quarterly tax estimator · federal</span><span class="live">Live</span></div>
+  <div class="calc-body">
+    <div class="calc-in">
+      <div class="field">
+        <label for="t_filing">Filing status</label>
+        <select id="t_filing">
+          <option value="single" selected>Single</option>
+          <option value="mfj">Married filing jointly</option>
+          <option value="hoh">Head of household</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="t_profit">Expected net profit for 2026</label>
+        <div class="inputwrap"><span class="pre">$</span><input id="t_profit" type="number" inputmode="decimal" value="85000" min="0" step="1000"></div>
+        <span class="hint">Business income after expenses, before tax. This is what goes on Schedule C line 31.</span>
+      </div>
+      <div class="field">
+        <label for="t_state">State income tax (rough)</label>
+        <div class="inputwrap"><input id="t_state" type="number" inputmode="decimal" value="0" min="0" max="20" step="0.1"><span class="suf">%</span></div>
+        <span class="hint">A flat rate on profit. Leave 0 for a federal-only figure.</span>
+      </div>
+      <div class="field">
+        <label for="t_paid">Estimated payments already sent this year</label>
+        <div class="inputwrap"><span class="pre">$</span><input id="t_paid" type="number" inputmode="decimal" value="0" min="0" step="100"></div>
+      </div>
+      <div class="field">
+        <label for="t_prior">Last year's total tax (Form 1040, line 24)</label>
+        <div class="inputwrap"><span class="pre">$</span><input id="t_prior" type="number" inputmode="decimal" value="" min="0" step="100" placeholder="optional"></div>
+        <span class="hint">Used for the safe-harbour test. Blank skips it.</span>
+      </div>
+      <div class="field">
+        <label for="t_prior_agi">Last year's AGI was above $150,000</label>
+        <select id="t_prior_agi">
+          <option value="no" selected>No</option>
+          <option value="yes">Yes — 110% rule instead of 100%</option>
+        </select>
+      </div>
+    </div>
+    <div class="calc-out" aria-live="polite">
+      <div>
+        <div class="big" id="t_total">$17,800<span class="u">total tax</span></div>
+        <div class="bigsub" id="t_perq">$4,450 per quarter · 20.9% of profit</div>
+      </div>
+      <dl class="kv">
+        <dt>Self-employment tax (15.3%)</dt><dd id="t_se">$12,010</dd>
+        <dt>Deduction for half of SE tax</dt><dd id="t_halfse" class="neg">−$6,005</dd>
+        <dt>Standard deduction</dt><dd id="t_std" class="neg">−$16,100</dd>
+        <dt>Qualified business income deduction</dt><dd id="t_qbi" class="neg">−$12,579</dd>
+        <dt>Taxable income</dt><dd id="t_taxable">$50,316</dd>
+        <dt>Federal income tax</dt><dd id="t_fed">$5,790</dd>
+        <dt>State income tax</dt><dd id="t_state_out">$0</dd>
+      </dl>
+      <div class="qrow"><span class="ql">Q1 · 15 Apr 2026</span><span class="qa" id="t_q1">$4,450</span></div>
+      <div class="qrow"><span class="ql">Q2 · 15 Jun 2026</span><span class="qa" id="t_q2">$4,450</span></div>
+      <div class="qrow"><span class="ql">Q3 · 15 Sep 2026</span><span class="qa" id="t_q3">$4,450</span></div>
+      <div class="qrow"><span class="ql">Q4 · 15 Jan 2027</span><span class="qa" id="t_q4">$4,450</span></div>
+      <div class="calc-note" id="t_note">Safe harness shown here.</div>
+    </div>
+  </div>
+</div>
+
+<h2 id="who-has-to-pay-quarterly">Who has to pay quarterly</h2>
+<p>The IRS treats income tax as pay-as-you-go. When nobody withholds for you, you pay in installments. For the 2026 tax year you have to make estimated payments if both of these are true:</p>
+<ul><li>you expect to owe <strong>$1,000 or more</strong> after subtracting withholding and refundable credits, and</li><li>your withholding and credits cover less than <strong>90% of this year's tax</strong> or <strong>100% of last year's</strong> (110% if last year's AGI was above $150,000, or $75,000 married filing separately).</li></ul>
+<p>In practice that means almost every profitable sole proprietor without a paycheck, and most single-member LLCs, pay quarterly. If you also have a W-2 job, you can raise withholding on Form W-4 instead — withholding is treated as paid evenly through the year, which is simpler than four transfers.</p>
+<h2 id="the-2026-due-dates">The 2026 due dates</h2>
+<table><thead><tr><th>Installment</th><th>Income period</th><th>Due</th></tr></thead><tbody><tr><td>1st</td><td>1 January – 31 March 2026</td><td>15 April 2026</td></tr><tr><td>2nd</td><td>1 April – 31 May 2026</td><td>15 June 2026</td></tr><tr><td>3rd</td><td>1 June – 31 August 2026</td><td>15 September 2026</td></tr><tr><td>4th</td><td>1 September – 31 December 2026</td><td>15 January 2027</td></tr></tbody></table>
+<p>The periods are deliberately uneven, which is why "quarterly" is misleading. A weekend or holiday moves the date to the next business day; the IRS publishes the current schedule with &lt;a href="https://www.irs.gov/forms-pubs/about-form-1040-es" rel="nofollow noopener" target="_blank"&gt;Form 1040-ES&lt;/a&gt;.</p>
+<h2 id="how-the-estimate-is-built">How the estimate is built</h2>
+<p>The calculator follows the order of Schedule SE and Form 1040 rather than applying a flat percentage:</p>
+<ol><li><strong>Self-employment tax.</strong> 92.35% of net profit is taxed at 15.3% — 12.4% Social Security up to the 2026 wage base of $184,500, plus 2.9% Medicare on all of it, plus 0.9% Additional Medicare above $200,000 ($250,000 joint). Below $400 of net earnings there is no SE tax.</li><li><strong>Half of SE tax is deducted</strong> from income before income tax is worked out.</li><li><strong>Standard deduction</strong> for 2026: $16,100 single, $32,200 joint, $24,150 head of household.</li><li><strong>Qualified business income deduction</strong>: up to 20% of qualified profit, applied here in its simplified form.</li><li><strong>Income tax</strong> from the 2026 rate tables, added to the SE tax and any state percentage you entered.</li></ol>
+<p>With $60,000 of net profit and single status:</p>
+<table><thead><tr><th>Line</th><th>Amount</th></tr></thead><tbody><tr><td>Net profit</td><td class="num">$60,000</td></tr><tr><td>Net earnings for SE tax (× 92.35%)</td><td class="num">$55,410</td></tr><tr><td>Social Security 12.4%</td><td class="num">$6,871</td></tr><tr><td>Medicare 2.9%</td><td class="num">$1,607</td></tr><tr><td>Self-employment tax</td><td class="num">$8,478</td></tr><tr><td>Half of SE tax</td><td class="num">−$4,239</td></tr><tr><td>Adjusted gross income</td><td class="num">$55,761</td></tr><tr><td>Standard deduction</td><td class="num">−$16,100</td></tr><tr><td>QBI deduction</td><td class="num">−$7,932</td></tr><tr><td>Taxable income</td><td class="num">$31,729</td></tr><tr><td>Federal income tax</td><td class="num">$3,559</td></tr><tr><td><strong>Total federal tax</strong></td><td><strong>$12,037</strong></td></tr><tr><td>Per installment</td><td class="num">$3,009</td></tr><tr><td>Effective rate on profit</td><td class="num">20.1%</td></tr></tbody></table>
+<h2 id="the-safe-harbour-and-why-it-matters-more-than-the-estimate">The safe harbour, and why it matters more than the estimate</h2>
+<p>The estimate tells you what you will owe. The safe harbour tells you the least you can pay without a penalty. Enter last year's total tax and the calculator shows both, because they answer different questions:</p>
+<ul><li><strong>90% of this year's tax</strong> protects you if this year is bigger than last year.</li><li><strong>100% of last year's tax</strong> (110% above the AGI threshold) protects you if this year is smaller and you would rather keep the cash until April.</li></ul>
+<p>Paying the smaller of the two is enough to avoid the underpayment penalty, even if the final bill in April is larger. The penalty is interest-like and calculated per day, so a late installment costs more the longer it stands.</p>
+<h2 id="what-to-do-with-the-number">What to do with the number</h2>
+<p><strong>Set aside as you get paid.</strong> Divide the annual estimate by your expected revenue and take that percentage out of every invoice into a separate account. At $60,000 of profit and, say, $80,000 of revenue, $12,037 is about 15% of each payment — plus state tax. Most freelancers use 25–30% to leave room for a good year.</p>
+<p><strong>Pay from the account, not from your current account.</strong> The IRS accepts &lt;a href="https://www.irs.gov/payments" rel="nofollow noopener" target="_blank"&gt;Direct Pay, EFTPS and card payments&lt;/a&gt;. Direct Pay from a bank account is free; cards carry a fee.</p>
+<p><strong>Pay even if you are late.</strong> The penalty keeps accruing until the payment lands; sending something now stops the clock on that portion.</p>
+<p><strong>Recalculate after a big month.</strong> The estimator is only as good as the profit figure. If a quarter comes in 40% above plan, re-run it — the annualised income installment method exists precisely for uneven years.</p>
+<h2 id="what-this-estimator-leaves-out">What this estimator leaves out</h2>
+<p>Credits (child tax credit, education, energy), itemised deductions, retirement contributions, the self-employed health insurance deduction, capital gains rates, the net investment income tax, prior-year overpayments applied forward, and every state rule beyond a flat percentage. Each one moves the real number. Treat the result as the right order of magnitude and confirm it on Form 1040-ES worksheets or with a tax professional.</p>
+<aside class="cta">
+  <div>
+    <span class="lab">The paid version</span>
+    <h3>Tessera Books</h3>
+    <p>a ledger with 22 Schedule C categories, a quarterly-tax engine and Schedule C reports — one HTML file that also exports to Excel.</p>
+    <div class="price">Instant download · links open in a new tab</div>
+  </div>
+  <div style="display:flex;gap:8px;flex-wrap:wrap">
+    <a class="btn primary" href="https://www.etsy.com/listing/4642501574/small-business-bookkeeping-quarterly-tax" target="_blank" rel="noopener nofollow">Etsy</a>
+    <a class="btn" href="https://whdanr.gumroad.com/l/books-and-tax" target="_blank" rel="noopener nofollow">Gumroad</a>
+  </div>
+</aside>
+<h2 id="sources">Sources</h2>
+<ul><li>&lt;a href="https://www.irs.gov/pub/irs-drop/rp-25-32.pdf" rel="nofollow noopener" target="_blank"&gt;IRS Rev. Proc. 2025-32&lt;/a&gt; — 2026 rate tables and standard deduction</li><li>&lt;a href="https://www.ssa.gov/news/en/cola/factsheets/2026.html" rel="nofollow noopener" target="_blank"&gt;SSA — 2026 COLA fact sheet&lt;/a&gt; — wage base $184,500</li><li>&lt;a href="https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes" rel="nofollow noopener" target="_blank"&gt;IRS — self-employment tax&lt;/a&gt;</li><li>&lt;a href="https://www.irs.gov/forms-pubs/about-form-1040-es" rel="nofollow noopener" target="_blank"&gt;IRS — Form 1040-ES&lt;/a&gt;</li></ul><section class="faq" aria-label="Questions"><h2>Questions people ask</h2><details><summary>How much should a self-employed person pay in quarterly taxes?</summary><p>Estimate the tax on your whole year's profit, subtract what has already been withheld or paid, and divide the rest into four installments. A single filer with $60,000 of 2026 profit owes roughly $12,000 in federal tax, about $3,000 a quarter.</p></details><details><summary>When are quarterly taxes due in 2026?</summary><p>15 April 2026, 15 June 2026, 15 September 2026 and 15 January 2027. The periods are not equal quarters — the second covers only April and May, and the fourth covers September to December.</p></details><details><summary>Do I have to pay quarterly if I am a new freelancer?</summary><p>You generally must once you expect to owe $1,000 or more for the year after withholding and credits. In your first year the 100% prior-year safe harbour is often not available, so the 90% of current-year tax test applies.</p></details><details><summary>What is the safe harbour rule?</summary><p>You avoid the underpayment penalty if your payments plus withholding reach 90% of this year's tax, or 100% of last year's tax (110% if last year's adjusted gross income was over $150,000). Pay against the smaller of those two.</p></details><details><summary>Does the estimator include state tax?</summary><p>Only as a flat percentage you enter. Real state rules have brackets, credits and local taxes, so treat that field as a rough set-aside rather than a filing figure.</p></details><details><summary>Why is my self-employment tax more than 15.3% of my profit?</summary><p>It is 15.3% of 92.35% of net profit, which is about 14.1% of profit, and above $200,000 of net earnings a further 0.9% Additional Medicare Tax applies. The figure shown here follows that order.</p></details></section>
+</div><aside class="toc"><span class="lab">On this page</span><ol><li><a href="#who-has-to-pay-quarterly">Who has to pay quarterly</a></li><li><a href="#the-2026-due-dates">The 2026 due dates</a></li><li><a href="#how-the-estimate-is-built">How the estimate is built</a></li><li><a href="#the-safe-harbour-and-why-it-matters-more-than-the-estimate">The safe harbour, and why it matters more than the estimate</a></li><li><a href="#what-to-do-with-the-number">What to do with the number</a></li><li><a href="#what-this-estimator-leaves-out">What this estimator leaves out</a></li><li><a href="#sources">Sources</a></li></ol></aside></div></div>
+</article>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>Tessera Tools</h4>
+        <p style="font-size:.875rem;color:var(--ink-2);max-width:36ch;margin:0">Three free calculators and plain-English guides for people who bill by the hour. Built by a small design studio. No accounts, no tracking, no download.</p>
+      </div>
+      <div>
+        <h4>Calculators</h4>
+        <ul>
+          <li><a href="/tessera-tools/tools/freelance-hourly-rate-calculator/">Hourly rate calculator</a></li>
+          <li><a href="/tessera-tools/tools/quarterly-tax-estimator/">Quarterly tax estimator</a></li>
+          <li><a href="/tessera-tools/tools/project-quote-calculator/">Quote &amp; deposit calculator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Guides</h4>
+        <ul>
+          <li><a href="/tessera-tools/guides/">All guides</a></li>
+          <li><a href="/tessera-tools/about/">About the maths</a></li>
+          <li><a href="/tessera-tools/privacy/">Privacy</a></li>
+          <li><a href="/tessera-tools/terms/">Terms</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fine">
+      <span>© 2026 Tessera Tools · Independent studio, Seoul</span>
+      <span>Educational estimates, not tax, legal or financial advice.</span>
+    </div>
+  </div>
+</footer>
+<script src="/tessera-tools/assets/app.js" defer></script>
+</body>
+</html>

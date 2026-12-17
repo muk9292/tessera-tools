@@ -1,0 +1,70 @@
+<div class="calc" data-calc="rate">
+  <div class="calc-head"><span class="t">Hourly rate calculator</span><span class="live">Live</span></div>
+  <div class="calc-body">
+    <div class="calc-in">
+      <div class="field">
+        <label for="r_currency">Currency (display only)</label>
+        <select id="r_currency">
+          <option value="USD" selected>US dollar · $</option>
+          <option value="GBP">Pound sterling · £</option>
+          <option value="EUR">Euro · €</option>
+          <option value="CAD">Canadian dollar · $</option>
+          <option value="AUD">Australian dollar · $</option>
+          <option value="NZD">New Zealand dollar · $</option>
+          <option value="SGD">Singapore dollar · $</option>
+          <option value="INR">Indian rupee · ₹</option>
+          <option value="JPY">Japanese yen · ¥</option>
+          <option value="KRW">Korean won · ₩</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="r_income">Income you want to keep, per year</label>
+        <div class="inputwrap"><span class="pre" data-cur>$</span><input id="r_income" type="number" inputmode="decimal" value="60000" min="0" step="500"></div>
+        <span class="hint">After tax and after business costs — the salary you are replacing.</span>
+      </div>
+      <div class="field">
+        <label for="r_overhead">Business expenses, per year</label>
+        <div class="inputwrap"><span class="pre" data-cur>$</span><input id="r_overhead" type="number" inputmode="decimal" value="6000" min="0" step="500"></div>
+        <span class="hint">Software, insurance, hardware, accounting, coworking, bank and platform fees.</span>
+      </div>
+      <div class="field">
+        <label for="r_tax">Tax and contributions set aside</label>
+        <div class="inputwrap"><input id="r_tax" type="number" inputmode="decimal" value="30" min="0" max="95" step="1"><span class="suf">%</span></div>
+        <span class="hint">Income tax plus self-employment tax, as a share of profit. 25–35% is usual in the US.</span>
+      </div>
+      <div class="field">
+        <label for="r_billable">Billable hours per week</label>
+        <div class="inputwrap"><input id="r_billable" type="number" inputmode="decimal" value="25" min="0" max="80" step="1"><span class="suf">h</span></div>
+        <span class="hint">Hours a client pays for. Admin, proposals, invoicing and gaps do not count.</span>
+      </div>
+      <div class="field">
+        <label for="r_weeks">Weeks worked per year</label>
+        <div class="inputwrap"><input id="r_weeks" type="number" inputmode="decimal" value="46" min="1" max="52" step="1"><span class="suf">wk</span></div>
+      </div>
+      <div class="field">
+        <label for="r_day">Hours in a billable day</label>
+        <div class="inputwrap"><input id="r_day" type="number" inputmode="decimal" value="8" min="1" max="16" step="1"><span class="suf">h</span></div>
+      </div>
+      <div class="field">
+        <label for="r_buffer">Profit buffer</label>
+        <div class="inputwrap"><input id="r_buffer" type="number" inputmode="decimal" value="10" min="0" max="100" step="1"><span class="suf">%</span></div>
+        <span class="hint">Padding for slow months, unpaid invoices and growth. Added on top of revenue.</span>
+      </div>
+    </div>
+    <div class="calc-out" aria-live="polite">
+      <div>
+        <div class="big" id="r_rate">$90.19<span class="u">/ hour</span></div>
+        <div class="bigsub" id="r_sub">Day rate $721 · week rate $2,255 · month $8,643</div>
+      </div>
+      <dl class="kv">
+        <dt>Break-even floor (no buffer)</dt><dd id="r_floor">$81.99 / hour</dd>
+        <dt>Premium rate (1.25×)</dt><dd id="r_premium">$112.73 / hour</dd>
+        <dt>Revenue you must bill</dt><dd id="r_revenue">$103,714</dd>
+        <dt>Billable hours a year</dt><dd id="r_hours">1,150 h</dd>
+        <dt>Revenue per month to stay on track</dt><dd id="r_month">$8,643 / month</dd>
+        <dt>Hourly if every working hour were billable</dt><dd id="r_allhours">$56.37 / hour</dd>
+      </dl>
+      <div class="calc-note" id="r_formula">Formula shown here.</div>
+    </div>
+  </div>
+</div>

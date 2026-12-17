@@ -1,0 +1,72 @@
+<div class="calc" data-calc="quote">
+  <div class="calc-head"><span class="t">Project quote &amp; deposit calculator</span><span class="live">Live</span></div>
+  <div class="calc-body">
+    <div class="calc-in">
+      <div class="field">
+        <label for="q_currency">Currency (display only)</label>
+        <select id="q_currency">
+          <option value="USD" selected>US dollar · $</option>
+          <option value="GBP">Pound sterling · £</option>
+          <option value="EUR">Euro · €</option>
+          <option value="CAD">Canadian dollar · $</option>
+          <option value="AUD">Australian dollar · $</option>
+          <option value="NZD">New Zealand dollar · $</option>
+          <option value="SGD">Singapore dollar · $</option>
+          <option value="INR">Indian rupee · ₹</option>
+          <option value="JPY">Japanese yen · ¥</option>
+          <option value="KRW">Korean won · ₩</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="q_hours">Estimated hours of work</label>
+        <div class="inputwrap"><input id="q_hours" type="number" inputmode="decimal" value="40" min="0" step="1"><span class="suf">h</span></div>
+        <span class="hint">Your honest estimate, not the number you hope for.</span>
+      </div>
+      <div class="field">
+        <label for="q_rate">Your hourly rate</label>
+        <div class="inputwrap"><span class="pre" data-cur>$</span><input id="q_rate" type="number" inputmode="decimal" value="85" min="0" step="1"></div>
+        <span class="hint">The rate the calculator above produces is a good starting point.</span>
+      </div>
+      <div class="field">
+        <label for="q_cont">Contingency on hours</label>
+        <div class="inputwrap"><input id="q_cont" type="number" inputmode="decimal" value="10" min="0" max="100" step="1"><span class="suf">%</span></div>
+        <span class="hint">Pad for revisions, waiting on feedback and the parts of a brief that always grow.</span>
+      </div>
+      <div class="field">
+        <label for="q_mat">Materials or third-party costs</label>
+        <div class="inputwrap"><span class="pre" data-cur>$</span><input id="q_mat" type="number" inputmode="decimal" value="0" min="0" step="10"></div>
+        <span class="hint">Passed through at cost, or with a handling margin — your call.</span>
+      </div>
+      <div class="field">
+        <label for="q_disc">Discount</label>
+        <div class="inputwrap"><input id="q_disc" type="number" inputmode="decimal" value="0" min="0" max="90" step="1"><span class="suf">%</span></div>
+      </div>
+      <div class="field">
+        <label for="q_tax">Sales tax or VAT</label>
+        <div class="inputwrap"><input id="q_tax" type="number" inputmode="decimal" value="0" min="0" max="40" step="0.1"><span class="suf">%</span></div>
+        <span class="hint">Only if you are registered and the service is taxable where the client is.</span>
+      </div>
+      <div class="field">
+        <label for="q_dep">Deposit</label>
+        <div class="inputwrap"><input id="q_dep" type="number" inputmode="decimal" value="50" min="0" max="100" step="5"><span class="suf">%</span></div>
+      </div>
+    </div>
+    <div class="calc-out" aria-live="polite">
+      <div>
+        <div class="big" id="q_total">$3,740<span class="u">quote total</span></div>
+        <div class="bigsub" id="q_deposit">Deposit $1,870 · balance $1,870</div>
+      </div>
+      <dl class="kv">
+        <dt>Quoted hours (with contingency)</dt><dd id="q_qh">44 h</dd>
+        <dt>Labour</dt><dd id="q_labour">$3,740</dd>
+        <dt>Materials</dt><dd id="q_matout">$0</dd>
+        <dt>Discount</dt><dd id="q_discount" class="neg">$0</dd>
+        <dt>Sales tax / VAT</dt><dd id="q_taxout">$0</dd>
+        <dt>Deposit due on acceptance</dt><dd id="q_depout">$1,870</dd>
+        <dt>Balance on delivery</dt><dd id="q_bal">$1,870</dd>
+        <dt>Effective rate after costs and discount</dt><dd id="q_eff">$85 / hour</dd>
+      </dl>
+      <div class="calc-note" id="q_note">Note shown here.</div>
+    </div>
+  </div>
+</div>

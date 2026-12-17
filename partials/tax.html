@@ -1,0 +1,61 @@
+<div class="calc" data-calc="tax">
+  <div class="calc-head"><span class="t">2026 quarterly tax estimator · federal</span><span class="live">Live</span></div>
+  <div class="calc-body">
+    <div class="calc-in">
+      <div class="field">
+        <label for="t_filing">Filing status</label>
+        <select id="t_filing">
+          <option value="single" selected>Single</option>
+          <option value="mfj">Married filing jointly</option>
+          <option value="hoh">Head of household</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="t_profit">Expected net profit for 2026</label>
+        <div class="inputwrap"><span class="pre">$</span><input id="t_profit" type="number" inputmode="decimal" value="85000" min="0" step="1000"></div>
+        <span class="hint">Business income after expenses, before tax. This is what goes on Schedule C line 31.</span>
+      </div>
+      <div class="field">
+        <label for="t_state">State income tax (rough)</label>
+        <div class="inputwrap"><input id="t_state" type="number" inputmode="decimal" value="0" min="0" max="20" step="0.1"><span class="suf">%</span></div>
+        <span class="hint">A flat rate on profit. Leave 0 for a federal-only figure.</span>
+      </div>
+      <div class="field">
+        <label for="t_paid">Estimated payments already sent this year</label>
+        <div class="inputwrap"><span class="pre">$</span><input id="t_paid" type="number" inputmode="decimal" value="0" min="0" step="100"></div>
+      </div>
+      <div class="field">
+        <label for="t_prior">Last year's total tax (Form 1040, line 24)</label>
+        <div class="inputwrap"><span class="pre">$</span><input id="t_prior" type="number" inputmode="decimal" value="" min="0" step="100" placeholder="optional"></div>
+        <span class="hint">Used for the safe-harbour test. Blank skips it.</span>
+      </div>
+      <div class="field">
+        <label for="t_prior_agi">Last year's AGI was above $150,000</label>
+        <select id="t_prior_agi">
+          <option value="no" selected>No</option>
+          <option value="yes">Yes — 110% rule instead of 100%</option>
+        </select>
+      </div>
+    </div>
+    <div class="calc-out" aria-live="polite">
+      <div>
+        <div class="big" id="t_total">$17,800<span class="u">total tax</span></div>
+        <div class="bigsub" id="t_perq">$4,450 per quarter · 20.9% of profit</div>
+      </div>
+      <dl class="kv">
+        <dt>Self-employment tax (15.3%)</dt><dd id="t_se">$12,010</dd>
+        <dt>Deduction for half of SE tax</dt><dd id="t_halfse" class="neg">−$6,005</dd>
+        <dt>Standard deduction</dt><dd id="t_std" class="neg">−$16,100</dd>
+        <dt>Qualified business income deduction</dt><dd id="t_qbi" class="neg">−$12,579</dd>
+        <dt>Taxable income</dt><dd id="t_taxable">$50,316</dd>
+        <dt>Federal income tax</dt><dd id="t_fed">$5,790</dd>
+        <dt>State income tax</dt><dd id="t_state_out">$0</dd>
+      </dl>
+      <div class="qrow"><span class="ql">Q1 · 15 Apr 2026</span><span class="qa" id="t_q1">$4,450</span></div>
+      <div class="qrow"><span class="ql">Q2 · 15 Jun 2026</span><span class="qa" id="t_q2">$4,450</span></div>
+      <div class="qrow"><span class="ql">Q3 · 15 Sep 2026</span><span class="qa" id="t_q3">$4,450</span></div>
+      <div class="qrow"><span class="ql">Q4 · 15 Jan 2027</span><span class="qa" id="t_q4">$4,450</span></div>
+      <div class="calc-note" id="t_note">Safe harness shown here.</div>
+    </div>
+  </div>
+</div>
