@@ -75,7 +75,7 @@ Registration matters too. A sole proprietor trading under their own name needs n
 
 California does not conform to the federal qualified business income deduction. [R&TC section 17201.6](https://law.justia.com/codes/california/code-rtc/division-2/part-10/chapter-3/article-6/section-17201-6/) states that section 199A of the Internal Revenue Code "shall not apply".
 
-The practical effect: on the federal return, $78,995 of AGI becomes $31,729 of taxable income after the $16,100 standard deduction and a $7,932 QBI deduction. California takes the same $78,995, subtracts $5,900 and taxes $73,095. The gap between those two numbers is why the state bill is larger than a proportional guess.
+The practical effect: on the federal return, $78,995 of AGI becomes $50,316 of taxable income after the $16,100 standard deduction and a $12,579 QBI deduction. California takes the same $78,995, subtracts $5,900 and taxes $73,095. The gap between those two numbers is why the state bill is larger than a proportional guess.
 
 If you moved to California mid-year, the same rule applies to the portion of the year you were a resident, plus California-source income earned before you arrived. Part-year residents file Form 540 with Schedule CA to make the adjustments.
 
