@@ -28,6 +28,68 @@ ORIGIN = "https://muk9292.github.io"
 BASE = "/tessera-tools"            # set to "" when the site moves to its own domain
 URL = ORIGIN + BASE
 
+# ---------------------------------------------------------------- canonical
+# The same pages are live on Blogger (https://tesseratools.blogspot.com),
+# which was published and submitted to Search Console first. Two self-canonical
+# copies of the same page would compete in search (duplicate content), so while
+# Blogger is the indexed home, every page here that has a 1:1 Blogger twin
+# points rel=canonical (and og:url) at the Blogger URL. GitHub Pages acts as
+# the fast static mirror and direct-run calculator hub until the site moves
+# over: then set CANONICAL_HOST = "self" (and point/redirect Blogger here).
+BLOG = "https://tesseratools.blogspot.com"
+CANONICAL_HOST = "blogger"         # "blogger" = defer to the indexed blog, "self" = own URL
+
+# front-matter `path` -> Blogger post slug at /2026/12/<slug>.html
+BLOGGER_SLUG = {
+    "tools/freelance-hourly-rate-calculator": "freelance-hourly-rate-calculator",
+    "tools/quarterly-tax-estimator": "quarterly-tax-estimator-for-self",
+    "tools/project-quote-calculator": "project-quote-and-deposit-calculator",
+    "guides/how-to-set-freelance-hourly-rate": "how-to-set-your-freelance-hourly-rate",
+    "guides/quarterly-estimated-taxes": "quarterly-estimated-taxes-for",
+    "guides/freelance-deposits-payment-terms": "deposits-and-payment-terms-that-get-paid",
+    "guides/schedule-c-deductions": "schedule-c-deductions-for-freelancers",
+    "guides/hourly-rate-vs-fixed-price-quote": "hourly-rate-or-fixed-price-for-project",
+    "guides/1099-tax-california": "1099-tax-in-california-2026",
+    "guides/1099-tax-texas": "1099-tax-in-texas-2026",
+    "guides/1099-tax-new-york": "1099-tax-in-new-york-2026",
+    "guides/1099-tax-florida": "1099-tax-in-florida-2026",
+    "guides/1099-tax-washington": "1099-tax-in-washington-2026",
+    "guides/1099-tax-illinois": "1099-tax-in-illinois-2026",
+    "guides/1099-tax-georgia": "1099-tax-in-georgia-2026",
+    "guides/1099-tax-north-carolina": "1099-tax-in-north-carolina-2026",
+    "guides/1099-tax-michigan": "1099-tax-in-michigan-2026",
+    "guides/freelance-web-developer-rate": "freelance-web-developer-rates-2026",
+    "guides/freelance-graphic-designer-rate": "freelance-graphic-designer-rates-2026",
+    "guides/freelance-ui-ux-designer-rate": "freelance-ui-ux-designer-rates-2026",
+    "guides/freelance-video-editor-rate": "freelance-video-editor-rates-2026",
+    "guides/freelance-copywriter-rate": "freelance-copywriter-rates-2026",
+    "guides/freelance-marketing-consultant-rate": "freelance-marketing-consultant-rates",
+    "guides/freelance-bookkeeper-rate": "freelance-bookkeeper-rates-2026",
+    "guides/freelance-photographer-rate": "freelance-photographer-rates-2026",
+    "guides/freelance-virtual-assistant-rate": "freelance-virtual-assistant-rates-2026",
+    "guides/1099-tax-by-state": "1099-tax-by-state-2026",
+    "guides/freelance-rates-by-role": "freelance-rates-by-role-2026",
+    "about": "about",
+    "privacy": "privacy",
+    "terms": "terms-of-use",
+}
+BLOGGER_INDEX = {
+    "": BLOG + "/",
+    "tools": BLOG + "/2026/12/calculators.html",
+    "guides": BLOG + "/2026/12/guides.html",
+}
+
+
+def canonical_url(path):
+    """Canonical URL for a page path (front-matter `path`, no slashes)."""
+    p = path.strip("/")
+    if CANONICAL_HOST == "blogger":
+        if p in BLOGGER_INDEX:
+            return BLOGGER_INDEX[p]
+        if p in BLOGGER_SLUG:
+            return f"{BLOG}/2026/12/{BLOGGER_SLUG[p]}.html"
+    return URL + "/" + (p + "/" if p else "")
+
 # --base "" --out preview   → a local copy with root-relative links, served from
 # the output folder (`python3 -m http.server` inside it).
 TODAY = datetime.date.today()
@@ -413,7 +475,7 @@ def build_article(meta, body_md, path, kind):
 </div>{toc_html(toc, meta.get('side', ''))}</div></div>
 </article>"""
 
-    canonical = URL + "/" + path.strip("/") + "/"
+    canonical = canonical_url(path)
     jsonld = {
         "@context": "https://schema.org",
         "@graph": [
@@ -464,7 +526,7 @@ def build_tool(meta, body_md, path):
 </div>{toc_html(toc, meta.get('side', ''))}</div></div>
 </article>"""
 
-    canonical = URL + "/" + path.strip("/") + "/"
+    canonical = canonical_url(path)
     jsonld = {
         "@context": "https://schema.org",
         "@graph": [
@@ -507,7 +569,7 @@ def build_page(meta, body_md, path):
 </div></header>
 <div class="wrap"><div class="layout"><div class="prose">{content}</div>{toc_html(toc)}</div></div>
 </article>"""
-    canonical = URL + "/" + (path.strip("/") + "/" if path.strip("/") else "")
+    canonical = canonical_url(path)
     meta.update({
         "title": meta.get("title") or f"{meta['h1']} — {SITE_NAME}",
         "canonical": canonical,
@@ -610,7 +672,7 @@ def build_indexes(items):
     home_meta = {
         "title": "Tessera Tools — free calculators for freelancers (rate, tax, quotes)",
         "description": "Three free calculators for freelancers and 1099 contractors: hourly rate from the income you want to keep, quarterly estimated tax on 2026 IRS figures, and project quotes with deposits. No signup.",
-        "canonical": URL + "/",
+        "canonical": canonical_url(""),
         "og_type": "website",
         "og_title": "Free calculators for freelancers — rate, tax, quotes",
         "og_image": URL + "/assets/og/home.png",
@@ -642,7 +704,7 @@ def build_indexes(items):
     tools_meta = {
         "title": "Free freelance calculators — rate, quarterly tax, quotes | Tessera Tools",
         "description": "Free browser calculators for freelancers: an hourly and day rate calculator, a 2026 quarterly estimated tax estimator for self-employed filers, and a project quote calculator with deposits.",
-        "canonical": URL + "/tools/",
+        "canonical": canonical_url("tools"),
         "og_image": URL + "/assets/og/tools.png",
         "jsonld": {"@context": "https://schema.org", "@graph": [
             {"@type": "CollectionPage", "name": "Free freelance calculators", "url": URL + "/tools/",
@@ -666,7 +728,7 @@ def build_indexes(items):
     guides_meta = {
         "title": "Guides for freelancers — rates, quarterly tax, invoices | Tessera Tools",
         "description": "Five guides on the financial mechanics of freelancing: setting an hourly rate, paying quarterly estimated tax, deposits and payment terms, Schedule C deductions, and quoting fixed prices.",
-        "canonical": URL + "/guides/",
+        "canonical": canonical_url("guides"),
         "og_image": URL + "/assets/og/guides.png",
         "jsonld": {"@context": "https://schema.org", "@graph": [
             {"@type": "CollectionPage", "name": "Freelance guides", "url": URL + "/guides/"},
