@@ -43,7 +43,13 @@ docs/               build output, served by GitHub Pages (main branch → /docs)
 
 ## Deploy
 
-Commits to `main` are served from `/docs` by GitHub Pages — nothing else is needed. Pushing a broken build publishes a broken page, so run the build and open `docs/index.html` first.
+GitHub Pages for `muk9292/tessera-tools` is served from the **`gh-pages` branch (root)** at https://muk9292.github.io/tessera-tools/. `main` holds the sources and the built `docs/`; `./deploy.sh` rebuilds and copies `docs/` to `gh-pages` in one step.
+
+```
+./deploy.sh        # python3 build.py + force-push docs/ as the gh-pages branch
+```
+
+Why `gh-pages`: the connected GitHub app can push code but cannot call the Pages settings API (`pages=write,administration=write` refused), and a project repo with a `gh-pages` branch is picked up automatically. If Pages is ever switched to `main /docs` in the repo settings, `deploy.sh` can be reduced to `git push origin main`. Pushing a broken build publishes a broken page, so run the build and open `docs/index.html` first.
 
 ## Canonical strategy (why this copy does not compete with Blogger)
 

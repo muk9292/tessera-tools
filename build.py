@@ -909,6 +909,7 @@ def main():
     if os.path.isdir(OUT):
         shutil.rmtree(OUT)
     os.makedirs(OUT, exist_ok=True)
+    write(".nojekyll", "")          # serve the files as-is on GitHub Pages
 
     items = load_content()
 
