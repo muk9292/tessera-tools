@@ -101,7 +101,7 @@ Run your own numbers in the [hourly rate calculator]({{BASE}}/tools/freelance-ho
 
 ## Three mistakes that cost California freelancers money
 
-- **Using the federal standard deduction.** It is $16,100 for 2026; California's is $5,900. A tax estimate built on the federal figure will understate the state bill by roughly $340 at the 9.3% rate.
+- **Using the federal standard deduction.** It is $16,100 for 2026; California's is $5,900. A tax estimate built on the federal figure understates the state bill by roughly $800 at this income, because the extra $10,200 of taxable income is taxed at 8% and 9.3%.
 - **Ignoring the 30/40/0/30 weighting.** Paying 25% four times looks sensible and still triggers an underpayment penalty in June, because California expects 40% by then.
 - **Forgetting the LLC tax.** An $800 minimum franchise tax on a business that lost money is a real bill, and it is not deductible from the federal self-employment tax you already owe.
 
