@@ -21,6 +21,7 @@ CONTENT = os.path.join(HERE, "content")
 TEMPLATES = os.path.join(HERE, "templates")
 ASSETS = os.path.join(HERE, "assets")
 PARTIALS = os.path.join(HERE, "partials")
+STATIC = os.path.join(HERE, "static")   # copied as-is (e.g. static/leebubu/)
 OUT = os.path.join(HERE, "docs")
 
 SITE_NAME = "Tessera Tools"
@@ -918,6 +919,8 @@ def main():
     build_favicon()
     shutil.copy(os.path.join(ASSETS, "favicon.svg"), os.path.join(OUT, "assets", "favicon.svg"))
     shutil.copy(os.path.join(ASSETS, "apple-touch-icon.png"), os.path.join(OUT, "assets", "apple-touch-icon.png"))
+    if os.path.isdir(STATIC):
+        shutil.copytree(STATIC, OUT, dirs_exist_ok=True)
 
     tools = []
     guides = []
