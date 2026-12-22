@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>이 부부 생존기 · 겨울 살림 생존템 모음</title>
+<meta name="description" content="이 부부 생존기 쇼츠에서 다룬 신혼집 겨울 살림·방한템을 한곳에 모았어요.">
+<meta name="theme-color" content="#FFF4E6">
+<meta property="og:type" content="website">
+<meta property="og:title" content="이 부부 생존기 · 겨울 살림 생존템 모음">
+<meta property="og:description" content="「신혼집 난방 전쟁」 「창문청소기가 집값을 올린다고?」 「다이어트는 내일, 치킨은 오늘」에 나온 살림·방한템 모음">
+<style>
+  :root {
+    --bg: #FFF4E6;
+    --card: #FFFFFF;
+    --ink: #231F20;
+    --muted: #6B625A;
+    --accent: #FF5A3C;
+    --accent-soft: #FFE3DA;
+    --line: #F0E2D0;
+    --shadow: 0 6px 18px rgba(120, 80, 40, .08);
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Nanum Gothic", sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    word-break: keep-all;
+  }
+  a { color: inherit; }
+  .wrap {
+    width: 100%;
+    max-width: 480px;
+    margin: 0 auto;
+    padding: 18px 16px 34px;
+    padding-bottom: calc(34px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .affiliate {
+    margin: 0 0 14px;
+    padding: 9px 12px;
+    border: 1px dashed #E3CDB5;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, .55);
+    color: var(--muted);
+    font-size: 11.5px;
+    line-height: 1.45;
+  }
+  .affiliate--bottom { margin: 18px 0 0; }
+
+  header.top { text-align: center; padding: 6px 2px 4px; }
+  .badge {
+    width: 58px; height: 58px;
+    margin: 0 auto 10px;
+    display: grid; place-items: center;
+    border-radius: 50%;
+    background: var(--card);
+    box-shadow: var(--shadow);
+    font-size: 30px;
+  }
+  h1 {
+    margin: 0;
+    font-size: 27px;
+    line-height: 1.24;
+    letter-spacing: -.02em;
+  }
+  h1 .sub {
+    display: block;
+    margin-top: 3px;
+    font-size: 23px;
+    color: var(--accent);
+  }
+  .lead {
+    margin: 10px 0 0;
+    color: var(--muted);
+    font-size: 13.5px;
+    line-height: 1.55;
+  }
+
+  .group { margin-top: 22px; }
+  .group h2 {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 0 0 10px 2px;
+    font-size: 16.5px;
+    line-height: 1.35;
+    letter-spacing: -.01em;
+  }
+  .group h2 .ep {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: var(--accent);
+    color: #fff;
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 0;
+  }
+
+  ul.items { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+
+  .card {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 76px;
+    padding: 13px 34px 13px 13px;
+    border-radius: 16px;
+    background: var(--card);
+    box-shadow: var(--shadow);
+    text-decoration: none;
+    transition: transform .12s ease, box-shadow .12s ease;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .card:hover { transform: translateY(-1px); box-shadow: 0 9px 22px rgba(120, 80, 40, .13); }
+  .card:active { transform: scale(.985); }
+  .card:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+  .ico {
+    flex: 0 0 auto;
+    width: 48px; height: 48px;
+    display: grid; place-items: center;
+    border-radius: 13px;
+    background: var(--accent-soft);
+    font-size: 25px;
+  }
+  .body { display: flex; flex-direction: column; min-width: 0; }
+  .name { font-size: 15.5px; font-weight: 700; line-height: 1.32; letter-spacing: -.01em; }
+  .desc { margin-top: 3px; color: var(--muted); font-size: 12.5px; line-height: 1.45; }
+  .meta { margin-top: 5px; color: var(--accent); font-size: 12px; font-weight: 700; }
+  .arrow {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #C9B8A4;
+    font-size: 26px;
+    line-height: 1;
+    font-weight: 300;
+  }
+
+  .note {
+    margin: 16px 2px 0;
+    color: var(--muted);
+    font-size: 11.5px;
+    line-height: 1.55;
+  }
+
+  footer { margin-top: 22px; text-align: center; }
+  .yt {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 11px 16px;
+    border-radius: 999px;
+    background: var(--ink);
+    color: #fff;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+  }
+  .yt:active { opacity: .85; }
+  footer p { margin: 10px 0 0; color: var(--muted); font-size: 11.5px; }
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <p class="affiliate">이 페이지의 링크를 통해 구매 시 쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 제공받습니다.</p>
+
+  <header class="top">
+    <div class="badge" aria-hidden="true">🧣</div>
+    <h1>이 부부 생존기<span class="sub">겨울 살림 생존템</span></h1>
+    <p class="lead">쇼츠에서 부부가 티격태격하며(?) 찾아낸<br>신혼집 겨울 필수템만 모았어요.</p>
+  </header>
+
+  <section class="group" aria-labelledby="ep-heat">
+    <h2 id="ep-heat"><span class="ep">난방 전쟁 편</span> ❄️ 이겨야 산다, 신혼집 난방</h2>
+    <ul class="items">
+
+      <li>
+        <a class="card" href="https://link.coupang.com/a/jzzzQ71LGK" target="_blank" rel="sponsored noopener">
+          <span class="ico" aria-hidden="true">🔥</span>
+          <span class="body">
+            <span class="name">한일전기 PTC 미니 온풍기</span>
+            <span class="desc">세우면 몇 초 만에 따뜻한 바람, 발밑 구원투수</span>
+            <span class="meta">54,900원 · 리뷰 1,600+ · 평점 4.6</span>
+          </span>
+          <span class="arrow" aria-hidden="true">›</span>
+        </a>
+      </li>
+
+    </ul>
+  </section>
+
+  <section class="group" aria-labelledby="ep-window">
+    <h2 id="ep-window"><span class="ep">창문청소기 편</span> 🪟 창문청소기가 집값을 올린다고?</h2>
+    <ul class="items">
+
+      <li>
+        <a class="card" href="https://link.coupang.com/a/jCYk1rUH5U" target="_blank" rel="sponsored noopener">
+          <span class="ico" aria-hidden="true">🪟</span>
+          <span class="body">
+            <span class="name">에코백스 윈봇 미니 창문 로봇청소기</span>
+            <span class="desc">붙여 두면 알아서 싹, 창문 청소 구원투수</span>
+            <span class="meta">299,000원 · 로켓배송</span>
+          </span>
+          <span class="arrow" aria-hidden="true">›</span>
+        </a>
+      </li>
+
+    </ul>
+  </section>
+
+  <section class="group" aria-labelledby="ep-tender">
+    <h2 id="ep-tender"><span class="ep">치킨텐더 편</span> 🍗 다이어트는 내일, 치킨은 오늘</h2>
+    <ul class="items">
+
+      <li>
+        <a class="card" href="https://link.coupang.com/a/jDI9fHUT12" target="_blank" rel="sponsored noopener">
+          <span class="ico" aria-hidden="true">🍗</span>
+          <span class="body">
+            <span class="name">하림 텐더스틱 (냉동) 1.2kg</span>
+            <span class="desc">에어프라이어 돌리면 끝, 한밤중 '단백질' 구원투수</span>
+            <span class="meta">1.2kg · 로켓프레시</span>
+          </span>
+          <span class="arrow" aria-hidden="true">›</span>
+        </a>
+      </li>
+
+    </ul>
+  </section>
+
+  <p class="note">· 가격·리뷰 수는 2026년 12월 21일 기준이에요. 옵션·쿠폰·재고에 따라 달라질 수 있으니 쿠팡에서 꼭 확인하고 구매해 주세요.<br>· 쇼츠 내용은 재미로 보는 개그이고, 구매는 각자 판단!</p>
+
+  <p class="affiliate affiliate--bottom">이 페이지의 링크를 통해 구매 시 쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 제공받습니다.</p>
+
+  <footer>
+    <a class="yt" href="https://www.youtube.com/@leebubu.survival" target="_blank" rel="noopener">▶ 이 부부 생존기 유튜브 쇼츠 보러 가기</a>
+    <p>이 부부 생존기 · @leebubu.survival</p>
+  </footer>
+
+</main>
+</body>
+</html>
